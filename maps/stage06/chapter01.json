@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "stage": 6,
+  "chapter": 1,
+  "width": 3600,
+  "height": 720,
+  "objects": [
+    {
+      "asset": "assets/terrain/floor_metal.png",
+      "x": 0,
+      "y": 600,
+      "w": 3600,
+      "h": 60,
+      "repeat": true
+    },
+    {
+      "asset": "spawn",
+      "x": 64,
+      "y": 536,
+      "w": 64,
+      "h": 64
+    },
+    {
+      "asset": "exit",
+      "x": 3450,
+      "y": 536,
+      "w": 64,
+      "h": 64
+    }
+  ]
+}

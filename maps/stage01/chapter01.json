@@ -1,0 +1,2215 @@
+{
+  "schemaVersion": 1,
+  "stage": 1,
+  "chapter": 1,
+  "width": 12000,
+  "height": 720,
+  "objects": [
+    {
+      "id": "fd32ab15-bf7e-40cc-910b-af8a54f94a16",
+      "asset": "spawn",
+      "x": 66,
+      "y": 540,
+      "w": 64,
+      "h": 64,
+      "range": 128,
+      "repeat": false
+    },
+    {
+      "id": "b988e23d-8e37-4dc7-b086-f2f182f4f75b",
+      "asset": "assets/terrain/metal_fill.png",
+      "x": 608,
+      "y": 416,
+      "w": 192,
+      "h": 192,
+      "range": 128,
+      "repeat": false
+    },
+    {
+      "id": "42ecb4d3-a5ac-49f8-b336-f116b27ea7f2",
+      "asset": "assets/tiles/decor_railing.png",
+      "x": 494,
+      "y": 469,
+      "w": 128,
+      "h": 138,
+      "range": 128,
+      "repeat": false
+    },
+    {
+      "id": "e6e1513f-d87f-45d3-bed4-bdd8395d9139",
+      "asset": "assets/tiles/block_vent.png",
+      "x": 672,
+      "y": 479,
+      "w": 64,
+      "h": 64,
+      "range": 128,
+      "repeat": false
+    },
+    {
+      "id": "187f700e-b915-46e8-b102-3741b60a540e",
+      "asset": "coin",
+      "x": 262,
+      "y": 563,
+      "w": 24,
+      "h": 32,
+      "range": 128,
+      "repeat": false
+    },
+    {
+      "id": "d3deb292-8b96-4111-acb6-ba8ad42e4fc2",
+      "asset": "coin",
+      "x": 302,
+      "y": 564,
+      "w": 24,
+      "h": 32,
+      "range": 128,
+      "repeat": false
+    },
+    {
+      "id": "23ea0baa-f289-489e-a043-90c11af1ace7",
+      "asset": "coin",
+      "x": 344,
+      "y": 562,
+      "w": 24,
+      "h": 32,
+      "range": 128,
+      "repeat": false
+    },
+    {
+      "id": "51ba6e3e-171c-4b65-96ce-6e8a124a9314",
+      "asset": "coin",
+      "x": 630,
+      "y": 375,
+      "w": 24,
+      "h": 32,
+      "range": 128,
+      "repeat": false
+    },
+    {
+      "id": "0697f242-9710-4570-b8fe-4c51abdf0202",
+      "asset": "coin",
+      "x": 683,
+      "y": 374,
+      "w": 24,
+      "h": 32,
+      "range": 128,
+      "repeat": false
+    },
+    {
+      "id": "1a64e82e-e14c-4f55-a994-8c1824a20036",
+      "asset": "coin",
+      "x": 730,
+      "y": 374,
+      "w": 24,
+      "h": 32,
+      "range": 128,
+      "repeat": false
+    },
+    {
+      "id": "f71db843-c015-4d95-9d77-725b5fd1b5c5",
+      "asset": "assets/terrain/floor_metal.png",
+      "x": 0,
+      "y": 600,
+      "w": 512,
+      "h": 60,
+      "range": 128,
+      "repeat": true
+    },
+    {
+      "id": "3f6fdd79-c4b1-4a83-a52d-ee393e203a89",
+      "asset": "assets/terrain/floor_metal.png",
+      "x": 2048,
+      "y": 600,
+      "w": 512,
+      "h": 60,
+      "range": 128,
+      "repeat": true
+    },
+    {
+      "id": "6f039aaf-9a72-4bd4-81a8-9835b8387ca9",
+      "asset": "assets/terrain/floor_metal.png",
+      "x": 2560,
+      "y": 600,
+      "w": 512,
+      "h": 60,
+      "range": 128,
+      "repeat": true
+    },
+    {
+      "id": "2a1084f2-d1b0-43c8-8938-765f6350567c",
+      "asset": "assets/terrain/floor_metal.png",
+      "x": 3072,
+      "y": 600,
+      "w": 128,
+      "h": 60,
+      "range": 128,
+      "repeat": true
+    },
+    {
+      "id": "d53b50a4-d5cc-4a81-a302-2d59ae8b49f3",
+      "asset": "assets/tiles/breakable_01.png",
+      "x": 252,
+      "y": 470,
+      "w": 40,
+      "h": 40,
+      "range": 128,
+      "repeat": false,
+      "health": 3,
+      "hitTextures": [
+        "breakable_02",
+        "breakable_03"
+      ]
+    },
+    {
+      "id": "00873529-8280-45cb-8fa9-2aa407003c3c",
+      "asset": "assets/tiles/block_question.png",
+      "x": 290,
+      "y": 467,
+      "w": 48,
+      "h": 48,
+      "range": 128,
+      "repeat": false,
+      "removeOnHit": true
+    },
+    {
+      "id": "18d9eb37-59b8-4413-b0f3-62038501d45e",
+      "asset": "assets/tiles/breakable_01.png",
+      "x": 335,
+      "y": 471,
+      "w": 40,
+      "h": 40,
+      "range": 128,
+      "repeat": false,
+      "health": 3,
+      "hitTextures": [
+        "breakable_02",
+        "breakable_03"
+      ]
+    },
+    {
+      "id": "87b79a63-cc70-49fc-8876-548f09b7ac5b",
+      "asset": "assets/enemies/drone/idle.png",
+      "x": 2300,
+      "y": 99,
+      "w": 64,
+      "h": 36,
+      "range": 320,
+      "repeat": false
+    },
+    {
+      "id": "fbf63db5-1ed1-4960-9494-571d494ef59c",
+      "asset": "gate",
+      "x": 2567,
+      "y": 504,
+      "w": 47,
+      "h": 101,
+      "range": 128,
+      "repeat": false,
+      "mechanic": {
+        "group": "B",
+        "cycle": 3200,
+        "stroke": 390,
+        "speed": 96,
+        "threshold": 1
+      }
+    },
+    {
+      "id": "d737c87d-c1bb-4509-9c3c-719733792901",
+      "asset": "assets/tiles/metal_platform.png",
+      "x": 2562,
+      "y": 461,
+      "w": 64,
+      "h": 41,
+      "range": 128,
+      "repeat": false
+    },
+    {
+      "id": "ce3ff12f-994e-45fe-a946-78782e3fad26",
+      "asset": "assets/tiles/metal_platform.png",
+      "x": 2624,
+      "y": 461,
+      "w": 64,
+      "h": 41,
+      "range": 128,
+      "repeat": false
+    },
+    {
+      "id": "7837890c-cb93-492e-b25e-4ac3a09e0f9d",
+      "asset": "assets/tiles/metal_platform.png",
+      "x": 2685,
+      "y": 461,
+      "w": 64,
+      "h": 41,
+      "range": 128,
+      "repeat": false
+    },
+    {
+      "id": "07083672-64b1-4b9a-aedf-f86b899720df",
+      "asset": "assets/tiles/metal_platform.png",
+      "x": 2747,
+      "y": 461,
+      "w": 64,
+      "h": 41,
+      "range": 128,
+      "repeat": false
+    },
+    {
+      "id": "cef3614e-4446-48b3-af36-764254943252",
+      "asset": "assets/objects/chest_closed.png",
+      "x": 2653,
+      "y": 558,
+      "w": 64,
+      "h": 48,
+      "range": 128,
+      "repeat": false
+    },
+    {
+      "id": "3941bfc8-6893-40a1-8f9b-f722f19d20c9",
+      "asset": "assets/terrain/metal_fill.png",
+      "x": 2810,
+      "y": 411,
+      "w": 196,
+      "h": 196,
+      "range": 128,
+      "repeat": false
+    },
+    {
+      "id": "9f7ace9f-f39a-48df-b345-802fe65a8cf6",
+      "asset": "assets/tiles/block_vent.png",
+      "x": 2750,
+      "y": 541,
+      "w": 64,
+      "h": 64,
+      "range": 128,
+      "repeat": false
+    },
+    {
+      "id": "3380c40d-1b3c-4cad-9c32-28d14f63e154",
+      "asset": "assets/tiles/block_core.png",
+      "x": 2749,
+      "y": 480,
+      "w": 64,
+      "h": 64,
+      "range": 128,
+      "repeat": false
+    },
+    {
+      "id": "cedd1f89-5a8c-49a1-9676-036f58679102",
+      "asset": "pressure_plate",
+      "x": 3008,
+      "y": 594,
+      "w": 120,
+      "h": 6,
+      "range": 128,
+      "repeat": false,
+      "mechanic": {
+        "group": "B",
+        "cycle": 3200,
+        "stroke": 390,
+        "speed": 96,
+        "threshold": 1
+      }
+    },
+    {
+      "id": "23d86064-d351-4bbb-8fff-7158a1e2758f",
+      "asset": "crate",
+      "x": 3356,
+      "y": 370,
+      "w": 64,
+      "h": 64,
+      "range": 128,
+      "repeat": false,
+      "mechanic": {
+        "group": "A",
+        "cycle": 3200,
+        "stroke": 390,
+        "speed": 96,
+        "threshold": 3
+      },
+      "mass": 1.5
+    },
+    {
+      "id": "a281dce2-4bdf-4eb1-a3b8-3f61bd5582da",
+      "asset": "assets/enemies/patrol/idle.png",
+      "x": 2199,
+      "y": 511,
+      "w": 64,
+      "h": 96,
+      "range": 128,
+      "repeat": false
+    },
+    {
+      "id": "b8c7a838-fd3f-4515-be51-6562efa082ab",
+      "asset": "assets/tiles/metal_platform.png",
+      "x": 2142,
+      "y": 424,
+      "w": 60,
+      "h": 41,
+      "range": 128,
+      "repeat": false
+    },
+    {
+      "id": "2e2a6fb8-63e4-4350-98f1-c9c8533a4101",
+      "asset": "assets/tiles/metal_03.png",
+      "x": 2201,
+      "y": 428,
+      "w": 60,
+      "h": 60,
+      "range": 128,
+      "repeat": false
+    },
+    {
+      "id": "5ef83cbd-2abd-4210-8b98-624525275270",
+      "asset": "assets/terrain/platform_metal.png",
+      "x": 2269,
+      "y": 430,
+      "w": 128,
+      "h": 35,
+      "range": 128,
+      "repeat": false,
+      "motion": {
+        "points": [
+          {
+            "x": 2556,
+            "y": 307
+          }
+        ],
+        "speed": 100,
+        "mode": "pingpong"
+      }
+    },
+    {
+      "id": "78e1a32e-f030-455d-babc-97d3625585a8",
+      "asset": "assets/enemies/patrol/idle.png",
+      "x": 2658,
+      "y": 374,
+      "w": 64,
+      "h": 96,
+      "range": 70,
+      "repeat": false
+    },
+    {
+      "id": "0c5b3896-eb9e-4235-8216-9942ad5efe33",
+      "asset": "assets/terrain/floor_metal.png",
+      "x": 3584,
+      "y": 600,
+      "w": 512,
+      "h": 60,
+      "range": 128,
+      "repeat": true
+    },
+    {
+      "id": "4cefc008-422f-4f68-82af-50dd393eda42",
+      "asset": "coin",
+      "x": 2832,
+      "y": 368,
+      "w": 24,
+      "h": 32,
+      "range": 128,
+      "repeat": false
+    },
+    {
+      "id": "4b449d0e-e54d-4109-8596-33aba586691f",
+      "asset": "coin",
+      "x": 2880,
+      "y": 368,
+      "w": 24,
+      "h": 32,
+      "range": 128,
+      "repeat": false
+    },
+    {
+      "id": "ad4c331f-8952-4de6-9f4a-0da2770e6488",
+      "asset": "coin",
+      "x": 2928,
+      "y": 368,
+      "w": 24,
+      "h": 32,
+      "range": 128,
+      "repeat": false
+    },
+    {
+      "id": "86da9143-6eef-4ec7-9935-8468ec4a9128",
+      "asset": "assets/terrain/floor_metal.png",
+      "x": 512,
+      "y": 600,
+      "w": 512,
+      "h": 60,
+      "range": 128,
+      "repeat": true
+    },
+    {
+      "id": "339e9e88-b60d-4b99-8492-7091357ec6f0",
+      "asset": "assets/terrain/floor_metal.png",
+      "x": 797,
+      "y": 417,
+      "w": 512,
+      "h": 60,
+      "range": 128,
+      "repeat": true
+    },
+    {
+      "id": "88c197df-908a-4032-9c65-a75aa276c278",
+      "asset": "assets/objects/chest_closed.png",
+      "x": 866,
+      "y": 550,
+      "w": 64,
+      "h": 56,
+      "range": 128,
+      "repeat": false
+    },
+    {
+      "id": "04bb7b8d-d090-4b71-bf74-9bec84194cad",
+      "asset": "assets/terrain/platform_metal.png",
+      "x": 1430,
+      "y": 423,
+      "w": 128,
+      "h": 35,
+      "range": 128,
+      "repeat": false
+    },
+    {
+      "id": "70d1aefc-9636-4560-941c-08cb94747ee5",
+      "asset": "assets/terrain/platform_metal.png",
+      "x": 1033,
+      "y": 606,
+      "w": 128,
+      "h": 35,
+      "range": 128,
+      "repeat": false,
+      "motion": {
+        "points": [
+          {
+            "x": 1360,
+            "y": 624
+          }
+        ],
+        "speed": 100,
+        "mode": "pingpong"
+      }
+    },
+    {
+      "id": "6526547c-0547-4fa0-b004-ca0689429179",
+      "asset": "assets/terrain/platform_metal.png",
+      "x": 1552,
+      "y": 608,
+      "w": 128,
+      "h": 35,
+      "range": 128,
+      "repeat": false,
+      "motion": {
+        "points": [
+          {
+            "x": 1952,
+            "y": 624
+          }
+        ],
+        "speed": 100,
+        "mode": "pingpong"
+      }
+    },
+    {
+      "id": "1fb61018-c4d5-4e77-b898-73c1541e1da9",
+      "asset": "coin",
+      "x": 1104,
+      "y": 544,
+      "w": 24,
+      "h": 32,
+      "range": 128,
+      "repeat": false
+    },
+    {
+      "id": "17944872-12b2-49fa-af85-ad1c1c9343f8",
+      "asset": "coin",
+      "x": 1168,
+      "y": 544,
+      "w": 24,
+      "h": 32,
+      "range": 128,
+      "repeat": false
+    },
+    {
+      "id": "5341cb64-40f8-4de5-b74b-ceeba6e15dc6",
+      "asset": "coin",
+      "x": 1232,
+      "y": 544,
+      "w": 24,
+      "h": 32,
+      "range": 128,
+      "repeat": false
+    },
+    {
+      "id": "1826d13b-8b97-4be0-b06d-e988a4feeec2",
+      "asset": "coin",
+      "x": 1296,
+      "y": 544,
+      "w": 24,
+      "h": 32,
+      "range": 128,
+      "repeat": false
+    },
+    {
+      "id": "eb12314b-6164-41fa-8691-83e241b9486c",
+      "asset": "assets/enemies/drone/idle.png",
+      "x": 1546,
+      "y": 297,
+      "w": 64,
+      "h": 36,
+      "range": 128,
+      "repeat": false
+    },
+    {
+      "id": "817a8fd7-e931-4ba0-a158-d8e148e979da",
+      "asset": "coin",
+      "x": 2128,
+      "y": 560,
+      "w": 24,
+      "h": 32,
+      "range": 128,
+      "repeat": false
+    },
+    {
+      "id": "77f9b5ef-f744-469c-adad-9c38abeb74bc",
+      "asset": "coin",
+      "x": 2304,
+      "y": 560,
+      "w": 24,
+      "h": 32,
+      "range": 128,
+      "repeat": false
+    },
+    {
+      "id": "7451607d-75d4-4329-9b70-6b74a2f117b8",
+      "asset": "coin",
+      "x": 2384,
+      "y": 560,
+      "w": 24,
+      "h": 32,
+      "range": 128,
+      "repeat": false
+    },
+    {
+      "id": "78fa6752-d21d-4ddb-b8ab-70cb013c5ee9",
+      "asset": "coin",
+      "x": 2224,
+      "y": 560,
+      "w": 24,
+      "h": 32,
+      "range": 128,
+      "repeat": false
+    },
+    {
+      "id": "1ef2c9e8-e9d1-432a-b3fe-bcbf31446463",
+      "asset": "assets/tiles/block_question.png",
+      "x": 2193,
+      "y": 271,
+      "w": 48,
+      "h": 48,
+      "range": 128,
+      "repeat": false,
+      "removeOnHit": true
+    },
+    {
+      "id": "c8901f2b-d86c-4f73-b450-316a85a13a10",
+      "asset": "assets/tiles/breakable_01.png",
+      "x": 2146,
+      "y": 271,
+      "w": 48,
+      "h": 48,
+      "range": 128,
+      "repeat": false,
+      "health": 3,
+      "hitTextures": [
+        "breakable_02",
+        "breakable_03"
+      ]
+    },
+    {
+      "id": "cb33530b-cf86-4443-a200-9a45332353bf",
+      "asset": "assets/tiles/breakable_01.png",
+      "x": 2236,
+      "y": 271,
+      "w": 48,
+      "h": 48,
+      "range": 128,
+      "repeat": false,
+      "health": 3,
+      "hitTextures": [
+        "breakable_02",
+        "breakable_03"
+      ]
+    },
+    {
+      "id": "0f0949ae-e9c7-448f-b545-f6f9a4f50107",
+      "asset": "assets/tiles/hazard_spike_01.png",
+      "x": 3136,
+      "y": 560,
+      "w": 64,
+      "h": 45,
+      "range": 128,
+      "repeat": false
+    },
+    {
+      "id": "10f184a8-50da-43b2-b70e-cb232abf1f1c",
+      "asset": "coin",
+      "x": 1904,
+      "y": 544,
+      "w": 24,
+      "h": 32,
+      "range": 128,
+      "repeat": false
+    },
+    {
+      "id": "13573ee5-4482-401b-a7b3-078746eefdaf",
+      "asset": "coin",
+      "x": 1680,
+      "y": 544,
+      "w": 24,
+      "h": 32,
+      "range": 128,
+      "repeat": false
+    },
+    {
+      "id": "5d15d54a-ad7d-4ddf-96cb-cf957664793f",
+      "asset": "coin",
+      "x": 1792,
+      "y": 464,
+      "w": 24,
+      "h": 32,
+      "range": 128,
+      "repeat": false
+    },
+    {
+      "id": "e2e5ef03-3c99-4a0a-9a7c-cd81bed042d4",
+      "asset": "assets/terrain/platform_metal.png",
+      "x": 3216,
+      "y": 608,
+      "w": 128,
+      "h": 35,
+      "range": 128,
+      "repeat": false,
+      "motion": {
+        "points": [
+          {
+            "x": 3280,
+            "y": 368
+          }
+        ],
+        "speed": 50,
+        "mode": "pingpong"
+      }
+    },
+    {
+      "id": "8552e1c6-61ce-4a2d-a8b1-e9b3e2a3d083",
+      "asset": "assets/terrain/platform_metal.png",
+      "x": 3088,
+      "y": 352,
+      "w": 128,
+      "h": 35,
+      "range": 128,
+      "repeat": false
+    },
+    {
+      "id": "24320cab-82b6-42b2-9e9f-c69d948aeaad",
+      "asset": "assets/tiles/block_steel.png",
+      "x": 3344,
+      "y": 544,
+      "w": 60,
+      "h": 60,
+      "range": 128,
+      "repeat": false
+    },
+    {
+      "id": "483cdd54-48ce-4d20-a261-925370b58d7c",
+      "asset": "assets/terrain/floor_metal.png",
+      "x": 3344,
+      "y": 600,
+      "w": 240,
+      "h": 60,
+      "range": 128,
+      "repeat": true
+    },
+    {
+      "id": "03c4db2a-0ec3-4b0e-892c-de8fc34cb5e8",
+      "asset": "assets/tiles/block_core.png",
+      "x": 3346,
+      "y": 487,
+      "w": 60,
+      "h": 60,
+      "range": 128,
+      "repeat": false
+    },
+    {
+      "id": "837b8e1d-55a7-4109-be88-7e9ff3fc7b4a",
+      "asset": "assets/tiles/metal_platform.png",
+      "x": 3341,
+      "y": 428,
+      "w": 120,
+      "h": 60,
+      "range": 128,
+      "repeat": false
+    },
+    {
+      "id": "00b3dabf-bfb1-4800-81f9-9e6fa6503f27",
+      "asset": "assets/objects/repair_station_close.png",
+      "x": 3696,
+      "y": 496,
+      "w": 96,
+      "h": 112,
+      "range": 128,
+      "repeat": false
+    },
+    {
+      "id": "38453017-ad29-4ff5-99ff-4a54c3ff96b2",
+      "asset": "assets/objects/chest_closed.png",
+      "x": 3808,
+      "y": 560,
+      "w": 64,
+      "h": 48,
+      "range": 128,
+      "repeat": false
+    },
+    {
+      "id": "f0049e55-94db-4698-8465-ecbbfbecbe17",
+      "asset": "assets/objects/oil_can.png",
+      "x": 3890,
+      "y": 566,
+      "w": 32,
+      "h": 40,
+      "range": 128,
+      "repeat": false
+    },
+    {
+      "id": "0b6778d3-0338-4e35-8b9f-a265c596facd",
+      "asset": "assets/tiles/decor_railing.png",
+      "x": 4026,
+      "y": 467,
+      "w": 128,
+      "h": 138,
+      "range": 128,
+      "repeat": false
+    },
+    {
+      "id": "3883e4d1-6ddb-4950-a151-4045f09ce5bf",
+      "asset": "assets/terrain/floor_metal.png",
+      "x": 4096,
+      "y": 600,
+      "w": 512,
+      "h": 60,
+      "range": 128,
+      "repeat": true
+    },
+    {
+      "id": "683ce640-5f8d-4383-b12a-6b9665873bee",
+      "asset": "assets/terrain/floor_metal.png",
+      "x": 4559,
+      "y": 650,
+      "w": 1362,
+      "h": 63,
+      "range": 128,
+      "repeat": true
+    },
+    {
+      "id": "8dfc715d-c702-4a56-9f10-7b4d4f65b4de",
+      "asset": "falling_platform",
+      "x": 4624,
+      "y": 544,
+      "w": 145,
+      "h": 24,
+      "range": 128,
+      "repeat": false,
+      "mechanic": {
+        "group": "A",
+        "cycle": 3200,
+        "stroke": 390,
+        "speed": 96,
+        "threshold": 1
+      }
+    },
+    {
+      "id": "f0bf6220-7f3a-4685-a0e7-e989d7644dbc",
+      "asset": "assets/terrain/platform_metal.png",
+      "x": 4880,
+      "y": 400,
+      "w": 128,
+      "h": 35,
+      "range": 128,
+      "repeat": false
+    },
+    {
+      "id": "c658f9c7-b5a2-4869-b9bc-3a7f3f08355e",
+      "asset": "falling_platform",
+      "x": 5088,
+      "y": 400,
+      "w": 145,
+      "h": 24,
+      "range": 128,
+      "repeat": false,
+      "mechanic": {
+        "group": "A",
+        "cycle": 3200,
+        "stroke": 390,
+        "speed": 96,
+        "threshold": 1
+      }
+    },
+    {
+      "id": "0041f205-9c24-4b45-ae2a-0223ff7eec0b",
+      "asset": "falling_platform",
+      "x": 5296,
+      "y": 400,
+      "w": 145,
+      "h": 24,
+      "range": 128,
+      "repeat": false,
+      "mechanic": {
+        "group": "A",
+        "cycle": 3200,
+        "stroke": 390,
+        "speed": 96,
+        "threshold": 1
+      }
+    },
+    {
+      "id": "9ff7967b-5b3c-46c5-a707-366d4687a633",
+      "asset": "assets/terrain/platform_metal.png",
+      "x": 5552,
+      "y": 464,
+      "w": 128,
+      "h": 35,
+      "range": 128,
+      "repeat": false
+    },
+    {
+      "id": "f8388912-29ee-4a2c-918e-90f941783258",
+      "asset": "coin",
+      "x": 4672,
+      "y": 496,
+      "w": 24,
+      "h": 32,
+      "range": 128,
+      "repeat": false
+    },
+    {
+      "id": "16c44aa7-abc0-4219-a28d-7aca39380cf8",
+      "asset": "coin",
+      "x": 5152,
+      "y": 352,
+      "w": 24,
+      "h": 32,
+      "range": 128,
+      "repeat": false
+    },
+    {
+      "id": "766081b7-1838-4d83-83e7-13249aeaf68a",
+      "asset": "coin",
+      "x": 4928,
+      "y": 352,
+      "w": 24,
+      "h": 32,
+      "range": 128,
+      "repeat": false
+    },
+    {
+      "id": "f33adc20-d03a-403a-866e-dc9dedf1f03f",
+      "asset": "coin",
+      "x": 5360,
+      "y": 352,
+      "w": 24,
+      "h": 32,
+      "range": 128,
+      "repeat": false
+    },
+    {
+      "id": "61766bc5-f3a9-4cdc-a96f-2206500c82f0",
+      "asset": "coin",
+      "x": 5600,
+      "y": 416,
+      "w": 24,
+      "h": 32,
+      "range": 128,
+      "repeat": false
+    },
+    {
+      "id": "3eb95ce3-dba9-4e5b-9a60-24f75c1a1aa6",
+      "asset": "assets/tiles/hazard_lava.png",
+      "x": 4592,
+      "y": 608,
+      "w": 208,
+      "h": 48,
+      "range": 128,
+      "repeat": false
+    },
+    {
+      "id": "a705b8b9-6c8c-4285-9a69-f79665df4c5a",
+      "asset": "assets/tiles/hazard_lava.png",
+      "x": 4784,
+      "y": 608,
+      "w": 176,
+      "h": 48,
+      "range": 128,
+      "repeat": false
+    },
+    {
+      "id": "fdb6e456-582f-465f-a339-a862390ec9f5",
+      "asset": "assets/tiles/hazard_lava.png",
+      "x": 4944,
+      "y": 608,
+      "w": 160,
+      "h": 48,
+      "range": 128,
+      "repeat": false
+    },
+    {
+      "id": "0142d117-1d63-46f4-8aaa-f1fb1cf6cdd3",
+      "asset": "assets/tiles/hazard_lava.png",
+      "x": 5088,
+      "y": 608,
+      "w": 160,
+      "h": 48,
+      "range": 128,
+      "repeat": false
+    },
+    {
+      "id": "ea33af86-b4e6-41f9-a63b-7622460edc25",
+      "asset": "assets/tiles/hazard_lava.png",
+      "x": 5232,
+      "y": 608,
+      "w": 160,
+      "h": 48,
+      "range": 128,
+      "repeat": false
+    },
+    {
+      "id": "15cd486b-de65-4a8e-9218-b1a674a79ec7",
+      "asset": "assets/tiles/hazard_lava.png",
+      "x": 5376,
+      "y": 608,
+      "w": 192,
+      "h": 48,
+      "range": 128,
+      "repeat": false
+    },
+    {
+      "id": "a3d8a8af-8a4d-4b7b-9460-584f922ebadd",
+      "asset": "assets/tiles/hazard_lava.png",
+      "x": 5552,
+      "y": 608,
+      "w": 176,
+      "h": 48,
+      "range": 128,
+      "repeat": false
+    },
+    {
+      "id": "12ab7e4d-b364-4113-88c4-68d04cb0d27c",
+      "asset": "assets/tiles/hazard_lava.png",
+      "x": 5712,
+      "y": 608,
+      "w": 224,
+      "h": 48,
+      "range": 128,
+      "repeat": false
+    },
+    {
+      "id": "96737d28-237a-4aef-80a4-13083ce95e36",
+      "asset": "assets/terrain/floor_metal.png",
+      "x": 6032,
+      "y": 408,
+      "w": 512,
+      "h": 60,
+      "range": 128,
+      "repeat": true
+    },
+    {
+      "id": "173297d1-004a-4056-a66e-51c8238b3668",
+      "asset": "assets/terrain/metal_fill.png",
+      "x": 6032,
+      "y": 464,
+      "w": 192,
+      "h": 256,
+      "range": 128,
+      "repeat": false
+    },
+    {
+      "id": "1a5b7ce8-7732-4bb9-bcd7-96dac27e4ffc",
+      "asset": "falling_platform",
+      "x": 5792,
+      "y": 384,
+      "w": 145,
+      "h": 24,
+      "range": 128,
+      "repeat": false,
+      "mechanic": {
+        "group": "A",
+        "cycle": 3200,
+        "stroke": 390,
+        "speed": 96,
+        "threshold": 1
+      }
+    },
+    {
+      "id": "328044dc-e209-4b36-9841-41a70b7735f2",
+      "asset": "assets/tiles/breakable_01.png",
+      "x": 4336,
+      "y": 448,
+      "w": 48,
+      "h": 48,
+      "range": 128,
+      "repeat": false,
+      "health": 3,
+      "hitTextures": [
+        "breakable_02",
+        "breakable_03"
+      ]
+    },
+    {
+      "id": "602aeff0-ebd3-4b77-852e-420f5946573f",
+      "asset": "assets/tiles/block_question.png",
+      "x": 4431,
+      "y": 448,
+      "w": 48,
+      "h": 48,
+      "range": 128,
+      "repeat": false,
+      "removeOnHit": true
+    },
+    {
+      "id": "c1460547-c3f1-4886-aa57-fccf05cf13db",
+      "asset": "assets/tiles/breakable_01.png",
+      "x": 4384,
+      "y": 448,
+      "w": 48,
+      "h": 48,
+      "range": 128,
+      "repeat": false,
+      "health": 3,
+      "hitTextures": [
+        "breakable_02",
+        "breakable_03"
+      ]
+    },
+    {
+      "id": "17f9dc09-183b-4e1a-bde7-3b711b536767",
+      "asset": "assets/tiles/breakable_01.png",
+      "x": 4477,
+      "y": 448,
+      "w": 48,
+      "h": 48,
+      "range": 128,
+      "repeat": false,
+      "health": 3,
+      "hitTextures": [
+        "breakable_02",
+        "breakable_03"
+      ]
+    },
+    {
+      "id": "5c6694c1-3184-4d1b-b9c3-f7278ef64af6",
+      "asset": "assets/objects/wrench.png",
+      "x": 3409,
+      "y": 567,
+      "w": 32,
+      "h": 32,
+      "range": 128,
+      "repeat": false
+    },
+    {
+      "id": "b71f0458-6c30-493d-b865-d03a3531036e",
+      "asset": "assets/terrain/floor_metal.png",
+      "x": 6352,
+      "y": 600,
+      "w": 640,
+      "h": 60,
+      "range": 128,
+      "repeat": true
+    },
+    {
+      "id": "7ca169e5-371a-4695-95f7-9713d16615e2",
+      "asset": "assets/enemies/patrol/idle.png",
+      "x": 6591,
+      "y": 506,
+      "w": 64,
+      "h": 96,
+      "range": 128,
+      "repeat": false
+    },
+    {
+      "id": "92fe4626-382d-47a1-9941-a8999f977ba2",
+      "asset": "assets/tiles/breakable_01.png",
+      "x": 956,
+      "y": 294,
+      "w": 40,
+      "h": 40,
+      "range": 128,
+      "repeat": false,
+      "health": 3,
+      "hitTextures": [
+        "breakable_02",
+        "breakable_03"
+      ]
+    },
+    {
+      "id": "35f1c259-61b8-4201-b865-b434d74a73af",
+      "asset": "assets/tiles/breakable_01.png",
+      "x": 916,
+      "y": 294,
+      "w": 40,
+      "h": 40,
+      "range": 128,
+      "repeat": false,
+      "health": 3,
+      "hitTextures": [
+        "breakable_02",
+        "breakable_03"
+      ]
+    },
+    {
+      "id": "7e960a60-3f45-47f1-9ab3-52d6f31cfdaa",
+      "asset": "assets/tiles/breakable_01.png",
+      "x": 997,
+      "y": 294,
+      "w": 40,
+      "h": 40,
+      "range": 128,
+      "repeat": false,
+      "health": 3,
+      "hitTextures": [
+        "breakable_02",
+        "breakable_03"
+      ]
+    },
+    {
+      "id": "3a936b35-455c-4bbb-b762-600d23b4f8b0",
+      "asset": "assets/tiles/breakable_01.png",
+      "x": 1037,
+      "y": 294,
+      "w": 40,
+      "h": 40,
+      "range": 128,
+      "repeat": false,
+      "health": 3,
+      "hitTextures": [
+        "breakable_02",
+        "breakable_03"
+      ]
+    },
+    {
+      "id": "043e243b-b176-4392-9e2b-1fe5e7217f51",
+      "asset": "assets/tiles/breakable_01.png",
+      "x": 1078,
+      "y": 294,
+      "w": 40,
+      "h": 40,
+      "range": 128,
+      "repeat": false,
+      "health": 3,
+      "hitTextures": [
+        "breakable_02",
+        "breakable_03"
+      ]
+    },
+    {
+      "id": "eaf22abd-4899-49b2-8468-037b058dd995",
+      "asset": "assets/tiles/breakable_01.png",
+      "x": 1118,
+      "y": 217,
+      "w": 40,
+      "h": 40,
+      "range": 128,
+      "repeat": false,
+      "health": 3,
+      "hitTextures": [
+        "breakable_02",
+        "breakable_03"
+      ]
+    },
+    {
+      "id": "38972397-8ddb-45cf-8c53-4e438a7c4437",
+      "asset": "assets/tiles/breakable_01.png",
+      "x": 1118,
+      "y": 257,
+      "w": 40,
+      "h": 40,
+      "range": 128,
+      "repeat": false,
+      "health": 3,
+      "hitTextures": [
+        "breakable_02",
+        "breakable_03"
+      ]
+    },
+    {
+      "id": "0517573a-0afd-43c2-bd6d-6d4bf20e3086",
+      "asset": "assets/tiles/breakable_01.png",
+      "x": 1078,
+      "y": 256,
+      "w": 40,
+      "h": 40,
+      "range": 128,
+      "repeat": false,
+      "health": 3,
+      "hitTextures": [
+        "breakable_02",
+        "breakable_03"
+      ]
+    },
+    {
+      "id": "3bd68e31-d17d-472c-b300-e551b07ae220",
+      "asset": "assets/tiles/block_question.png",
+      "x": 1199,
+      "y": 125,
+      "w": 40,
+      "h": 40,
+      "range": 128,
+      "repeat": false,
+      "removeOnHit": true
+    },
+    {
+      "id": "5e647795-e500-4736-bd8c-189d806e66e5",
+      "asset": "assets/tiles/block_question.png",
+      "x": 5240,
+      "y": 227,
+      "w": 40,
+      "h": 40,
+      "range": 128,
+      "repeat": false,
+      "removeOnHit": true
+    },
+    {
+      "id": "f29c6f73-ee21-48de-9f5b-70005068c11b",
+      "asset": "assets/tiles/metal_03.png",
+      "x": 4144,
+      "y": 471,
+      "w": 64,
+      "h": 41,
+      "range": 128,
+      "repeat": false
+    },
+    {
+      "id": "bd5a591e-e56a-4d03-8642-19cf1abcc6bd",
+      "asset": "assets/tiles/block_vent.png",
+      "x": 4144,
+      "y": 512,
+      "w": 64,
+      "h": 64,
+      "range": 128,
+      "repeat": false
+    },
+    {
+      "id": "7ec343a7-0f07-4cb8-ae11-ae5d46500687",
+      "asset": "assets/terrain/floor_metal.png",
+      "x": 6736,
+      "y": 328,
+      "w": 512,
+      "h": 60,
+      "range": 128,
+      "repeat": true
+    },
+    {
+      "id": "e3f8f58d-59f5-4062-aabf-5254708362ea",
+      "asset": "assets/objects/repair_station_close.png",
+      "x": 6752,
+      "y": 496,
+      "w": 96,
+      "h": 112,
+      "range": 128,
+      "repeat": false
+    },
+    {
+      "id": "49bdab72-3e6d-4661-a3bf-51c455f4b2f8",
+      "asset": "assets/objects/chest_closed.png",
+      "x": 6880,
+      "y": 560,
+      "w": 64,
+      "h": 41,
+      "range": 128,
+      "repeat": false
+    },
+    {
+      "id": "b3e7cfc3-61c7-4fea-8401-571aca9b41f1",
+      "asset": "assets/enemies/drone/idle.png",
+      "x": 4032,
+      "y": 256,
+      "w": 64,
+      "h": 36,
+      "range": 128,
+      "repeat": false
+    },
+    {
+      "id": "dd968421-91f1-4732-a752-c62cbbdc2223",
+      "asset": "assets/objects/oil_can.png",
+      "x": 6368,
+      "y": 624,
+      "w": 32,
+      "h": 40,
+      "range": 128,
+      "repeat": false
+    },
+    {
+      "id": "f0813c66-ae02-4ecd-86a0-a98fc9f27140",
+      "asset": "coin",
+      "x": 6464,
+      "y": 368,
+      "w": 24,
+      "h": 32,
+      "range": 128,
+      "repeat": false
+    },
+    {
+      "id": "3d3eb383-cf57-4b28-9d72-bdfdb397a88e",
+      "asset": "coin",
+      "x": 6528,
+      "y": 288,
+      "w": 24,
+      "h": 32,
+      "range": 128,
+      "repeat": false
+    },
+    {
+      "id": "cdf7c0f7-f3d8-49c7-ae55-276d21f2cbcf",
+      "asset": "coin",
+      "x": 6608,
+      "y": 240,
+      "w": 24,
+      "h": 32,
+      "range": 128,
+      "repeat": false
+    },
+    {
+      "id": "26dc52a8-6b2f-48bb-90cb-b53da73a680a",
+      "asset": "coin",
+      "x": 6688,
+      "y": 256,
+      "w": 24,
+      "h": 32,
+      "range": 128,
+      "repeat": false
+    },
+    {
+      "id": "f2d227a3-cb77-4ed1-9b45-8434b4c4def1",
+      "asset": "assets/terrain/floor_metal.png",
+      "x": 6736,
+      "y": 136,
+      "w": 512,
+      "h": 60,
+      "range": 128,
+      "repeat": true
+    },
+    {
+      "id": "24f33231-d9f9-426c-88a5-ce60c3fee77a",
+      "asset": "electric",
+      "x": 6832,
+      "y": 192,
+      "w": 16,
+      "h": 144,
+      "range": 128,
+      "repeat": false,
+      "mechanic": {
+        "group": "A",
+        "cycle": 2600,
+        "stroke": 390,
+        "speed": 96,
+        "threshold": 1
+      }
+    },
+    {
+      "id": "44a835e6-2408-4695-af26-99d2b1ca8a7b",
+      "asset": "electric",
+      "x": 7024,
+      "y": 192,
+      "w": 16,
+      "h": 144,
+      "range": 128,
+      "repeat": false,
+      "mechanic": {
+        "group": "A",
+        "cycle": 2600,
+        "stroke": 390,
+        "speed": 96,
+        "threshold": 1
+      }
+    },
+    {
+      "id": "1dac77fb-533b-41ca-b37e-6ff2c1bd0ecd",
+      "asset": "electric",
+      "x": 7216,
+      "y": 192,
+      "w": 16,
+      "h": 144,
+      "range": 128,
+      "repeat": false,
+      "mechanic": {
+        "group": "A",
+        "cycle": 2600,
+        "stroke": 390,
+        "speed": 96,
+        "threshold": 1
+      }
+    },
+    {
+      "id": "232e6e48-2f7a-45a8-8068-7a13e9a127fb",
+      "asset": "assets/terrain/metal_fill.png",
+      "x": 6992,
+      "y": 524,
+      "w": 196,
+      "h": 196,
+      "range": 128,
+      "repeat": false
+    },
+    {
+      "id": "9204bf3d-3024-4af8-bc81-0ebf2886edbe",
+      "asset": "assets/terrain/metal_fill.png",
+      "x": 6992,
+      "y": 384,
+      "w": 196,
+      "h": 144,
+      "range": 128,
+      "repeat": false
+    },
+    {
+      "id": "55151de6-e6e5-4cc3-b15a-43f9868cc72d",
+      "asset": "assets/tiles/metal_slope_up.png",
+      "x": 6736,
+      "y": 80,
+      "w": 64,
+      "h": 60,
+      "range": 128,
+      "repeat": false
+    },
+    {
+      "id": "5722b6b6-dc3a-4c66-9f38-ae5ec8e81597",
+      "asset": "assets/tiles/metal_01.png",
+      "x": 6796,
+      "y": 49,
+      "w": 64,
+      "h": 96,
+      "range": 128,
+      "repeat": false
+    },
+    {
+      "id": "7e399f1e-0e58-48c1-9986-48b6a0d8cf2a",
+      "asset": "coin",
+      "x": 1472,
+      "y": 320,
+      "w": 24,
+      "h": 32,
+      "range": 128,
+      "repeat": false
+    },
+    {
+      "id": "06f88b7a-2d7a-4cf0-b9ab-fe34329744f2",
+      "asset": "coin",
+      "x": 1472,
+      "y": 224,
+      "w": 24,
+      "h": 32,
+      "range": 128,
+      "repeat": false
+    },
+    {
+      "id": "8cf18324-5215-4623-bfa3-5afeaeab2857",
+      "asset": "coin",
+      "x": 1472,
+      "y": 144,
+      "w": 24,
+      "h": 32,
+      "range": 128,
+      "repeat": false
+    },
+    {
+      "id": "9b8dd66a-660a-4ff8-a158-f31091b04f7c",
+      "asset": "coin",
+      "x": 2160,
+      "y": 224,
+      "w": 24,
+      "h": 32,
+      "range": 128,
+      "repeat": false
+    },
+    {
+      "id": "4bcc44bf-6cba-4237-9151-31a4ec343140",
+      "asset": "coin",
+      "x": 2256,
+      "y": 224,
+      "w": 24,
+      "h": 32,
+      "range": 128,
+      "repeat": false
+    },
+    {
+      "id": "b3cb09bb-0f3c-4543-9238-b5dc5ce10e60",
+      "asset": "coin",
+      "x": 3136,
+      "y": 304,
+      "w": 24,
+      "h": 32,
+      "range": 128,
+      "repeat": false
+    },
+    {
+      "id": "3dac6182-83e4-4e10-a73d-48b0a1fcccdf",
+      "asset": "assets/terrain/floor_metal.png",
+      "x": 7248,
+      "y": 328,
+      "w": 512,
+      "h": 60,
+      "range": 128,
+      "repeat": true
+    },
+    {
+      "id": "6ab0e7b3-0661-44d4-9bb4-b1fa5f156e77",
+      "asset": "assets/terrain/metal_fill.png",
+      "x": 7184,
+      "y": 384,
+      "w": 196,
+      "h": 144,
+      "range": 128,
+      "repeat": false
+    },
+    {
+      "id": "cd571d3f-3363-4d88-9a39-e205f37f5aef",
+      "asset": "assets/terrain/metal_fill.png",
+      "x": 7184,
+      "y": 528,
+      "w": 196,
+      "h": 192,
+      "range": 128,
+      "repeat": false
+    },
+    {
+      "id": "c65218f2-ff29-4d56-bbe9-1a2201dba444",
+      "asset": "assets/terrain/floor_metal.png",
+      "x": 7376,
+      "y": 600,
+      "w": 512,
+      "h": 60,
+      "range": 128,
+      "repeat": true
+    },
+    {
+      "id": "04774220-1d88-46e5-a541-e7a08710bf2e",
+      "asset": "assets/tiles/block_vent.png",
+      "x": 6797,
+      "y": 0,
+      "w": 65,
+      "h": 64,
+      "range": 128,
+      "repeat": false
+    },
+    {
+      "id": "51e08513-56ef-4190-891a-1138fcf03682",
+      "asset": "gate",
+      "x": 7717,
+      "y": 387,
+      "w": 43,
+      "h": 219,
+      "range": 128,
+      "repeat": false,
+      "mechanic": {
+        "group": "C",
+        "cycle": 3200,
+        "stroke": 390,
+        "speed": 96,
+        "threshold": 1
+      }
+    },
+    {
+      "id": "e9e2d852-a7e4-4110-90ed-4ca8a60d8b88",
+      "asset": "crate",
+      "x": 7059,
+      "y": 74,
+      "w": 64,
+      "h": 64,
+      "range": 128,
+      "repeat": false,
+      "mass": 1.5
+    },
+    {
+      "id": "e85d0388-c8cc-40f5-bdb0-ccd13fdaf949",
+      "asset": "pressure_plate",
+      "x": 7638,
+      "y": 322,
+      "w": 120,
+      "h": 6,
+      "range": 128,
+      "repeat": false,
+      "mechanic": {
+        "group": "C",
+        "cycle": 3200,
+        "stroke": 390,
+        "speed": 96,
+        "threshold": 1
+      }
+    },
+    {
+      "id": "727cd09a-ce87-4a7e-be99-083230007132",
+      "asset": "electric",
+      "x": 7213,
+      "y": 0,
+      "w": 16,
+      "h": 144,
+      "range": 128,
+      "repeat": false,
+      "mechanic": {
+        "group": "A",
+        "cycle": 2600,
+        "stroke": 390,
+        "speed": 96,
+        "threshold": 1
+      }
+    },
+    {
+      "id": "892e9cd9-0517-4f75-9e48-e291eec70a79",
+      "asset": "coin",
+      "x": 7472,
+      "y": 448,
+      "w": 24,
+      "h": 32,
+      "range": 128,
+      "repeat": false
+    },
+    {
+      "id": "578404de-198f-4ab8-a053-87eb5e91305c",
+      "asset": "coin",
+      "x": 7392,
+      "y": 560,
+      "w": 24,
+      "h": 32,
+      "range": 128,
+      "repeat": false
+    },
+    {
+      "id": "16b65454-82be-4de8-974c-b0d151f3a8a5",
+      "asset": "coin",
+      "x": 7424,
+      "y": 496,
+      "w": 24,
+      "h": 32,
+      "range": 128,
+      "repeat": false
+    },
+    {
+      "id": "f6b85b9b-fe90-493d-a215-a3bf9ec9f2e4",
+      "asset": "coin",
+      "x": 7520,
+      "y": 432,
+      "w": 24,
+      "h": 32,
+      "range": 128,
+      "repeat": false
+    },
+    {
+      "id": "fc867898-deca-48f5-87cd-a9d0d7575006",
+      "asset": "coin",
+      "x": 7568,
+      "y": 464,
+      "w": 24,
+      "h": 32,
+      "range": 128,
+      "repeat": false
+    },
+    {
+      "id": "797ffb9f-54e7-4f67-b6e2-6c80fcb1b97a",
+      "asset": "coin",
+      "x": 7616,
+      "y": 512,
+      "w": 24,
+      "h": 32,
+      "range": 128,
+      "repeat": false
+    },
+    {
+      "id": "1aae8266-a986-4647-a1a9-9df5faddfe10",
+      "asset": "coin",
+      "x": 7648,
+      "y": 560,
+      "w": 24,
+      "h": 32,
+      "range": 128,
+      "repeat": false
+    },
+    {
+      "id": "40db03f2-14e2-4ec0-ab1a-508e65af4689",
+      "asset": "assets/flowers/flower_1.png",
+      "x": 7520,
+      "y": 560,
+      "w": 22,
+      "h": 42,
+      "range": 128,
+      "repeat": false
+    },
+    {
+      "id": "fd835a91-0d8d-44b2-b9fb-2f47e633c2e3",
+      "asset": "coin",
+      "x": 7472,
+      "y": 560,
+      "w": 24,
+      "h": 32,
+      "range": 128,
+      "repeat": false
+    },
+    {
+      "id": "b3ca2d12-bbf3-487b-83b4-3154af6c51cb",
+      "asset": "coin",
+      "x": 7520,
+      "y": 512,
+      "w": 24,
+      "h": 32,
+      "range": 128,
+      "repeat": false
+    },
+    {
+      "id": "16ee2e84-2f14-46b7-a9d1-e025ea9d2dc6",
+      "asset": "coin",
+      "x": 7568,
+      "y": 560,
+      "w": 24,
+      "h": 32,
+      "range": 128,
+      "repeat": false
+    },
+    {
+      "id": "30b0f072-1ae0-4a8d-a5f3-264896ca86ef",
+      "asset": "assets/terrain/floor_metal.png",
+      "x": 7888,
+      "y": 600,
+      "w": 512,
+      "h": 60,
+      "range": 128,
+      "repeat": true
+    },
+    {
+      "id": "e979b3f5-5df5-40f0-ac55-076de99e6085",
+      "asset": "assets/terrain/metal_fill.png",
+      "x": 8400,
+      "y": 368,
+      "w": 162,
+      "h": 274,
+      "range": 128,
+      "repeat": false
+    },
+    {
+      "id": "9f92eb5a-c218-442c-b341-c1cf5e984fa4",
+      "asset": "assets/terrain/metal_fill.png",
+      "x": 8560,
+      "y": 368,
+      "w": 130,
+      "h": 274,
+      "range": 128,
+      "repeat": false
+    },
+    {
+      "id": "4bb81d00-2167-4d65-9faf-f2e18921e0f3",
+      "asset": "assets/terrain/metal_fill.png",
+      "x": 8560,
+      "y": 224,
+      "w": 226,
+      "h": 146,
+      "range": 128,
+      "repeat": false
+    },
+    {
+      "id": "239d1899-caf8-4a76-93f7-b00874859f9b",
+      "asset": "spring",
+      "x": 8336,
+      "y": 544,
+      "w": 64,
+      "h": 64,
+      "range": 128,
+      "repeat": false
+    },
+    {
+      "id": "f40ba426-69f1-4ba3-977b-8a35b27bebf1",
+      "asset": "spring",
+      "x": 8496,
+      "y": 304,
+      "w": 64,
+      "h": 64,
+      "range": 128,
+      "repeat": false
+    },
+    {
+      "id": "24ac8982-a6db-46c3-9b89-f353942ccbd5",
+      "asset": "assets/terrain/floor_metal.png",
+      "x": 8272,
+      "y": 0,
+      "w": 512,
+      "h": 60,
+      "range": 128,
+      "repeat": true
+    },
+    {
+      "id": "a2f1366c-4f2e-4b95-87b1-2c317621e266",
+      "asset": "assets/terrain/floor_metal.png",
+      "x": 7760,
+      "y": 0,
+      "w": 512,
+      "h": 60,
+      "range": 128,
+      "repeat": true
+    },
+    {
+      "id": "c7f1d7ee-74a5-420c-a6aa-d82a2271d927",
+      "asset": "assets/enemies/patrol/idle.png",
+      "x": 8080,
+      "y": 512,
+      "w": 64,
+      "h": 96,
+      "range": 128,
+      "repeat": false
+    },
+    {
+      "id": "8669e521-35f1-4a4e-9896-0cc51ed152c7",
+      "asset": "assets/enemies/drone/idle.png",
+      "x": 8080,
+      "y": 176,
+      "w": 64,
+      "h": 36,
+      "range": 128,
+      "repeat": false
+    },
+    {
+      "id": "b1140ad1-bdd5-4333-b4c5-13d8c7bfc746",
+      "asset": "assets/enemies/patrol/idle.png",
+      "x": 7408,
+      "y": 240,
+      "w": 64,
+      "h": 96,
+      "range": 128,
+      "repeat": false
+    },
+    {
+      "id": "95a23e71-9928-49eb-aa2c-97d8d15edc11",
+      "asset": "assets/tiles/block_warning.png",
+      "x": 8816,
+      "y": 105,
+      "w": 48,
+      "h": 48,
+      "range": 128,
+      "repeat": false
+    },
+    {
+      "id": "22a0acd1-9a20-4cc6-b52d-e20caddab689",
+      "asset": "assets/tiles/metal_platform.png",
+      "x": 8773,
+      "y": 223,
+      "w": 128,
+      "h": 32,
+      "range": 128,
+      "repeat": false
+    },
+    {
+      "id": "1b7533a1-814b-42bd-91bb-c17609593e87",
+      "asset": "flight_wall",
+      "x": 9200,
+      "y": 0,
+      "w": 76,
+      "h": 185,
+      "range": 128,
+      "repeat": false
+    },
+    {
+      "id": "da1a6228-3074-480b-939b-cb05253caa10",
+      "asset": "flight_wall",
+      "x": 9200,
+      "y": 475,
+      "w": 76,
+      "h": 245,
+      "range": 128,
+      "repeat": false
+    },
+    {
+      "id": "4d37a491-2d88-489a-b477-dc1bbb1fbb33",
+      "asset": "flight_wall",
+      "x": 9420,
+      "y": 0,
+      "w": 76,
+      "h": 265,
+      "range": 128,
+      "repeat": false
+    },
+    {
+      "id": "2fc1b214-23c1-4781-b642-6ed9f8ef5c78",
+      "asset": "flight_wall",
+      "x": 9420,
+      "y": 555,
+      "w": 76,
+      "h": 165,
+      "range": 128,
+      "repeat": false
+    },
+    {
+      "id": "f08ac48e-ae3d-4ee8-9346-4fad22d8687e",
+      "asset": "assets/enemies/drone/idle.png",
+      "x": 9530,
+      "y": 392,
+      "w": 64,
+      "h": 36,
+      "range": 128,
+      "repeat": false
+    },
+    {
+      "id": "b02251a3-4221-4eb1-83df-e6c4b6bd6f6c",
+      "asset": "flight_wall",
+      "x": 9640,
+      "y": 0,
+      "w": 76,
+      "h": 145,
+      "range": 128,
+      "repeat": false
+    },
+    {
+      "id": "ea01088e-40bc-4820-aec4-af95c119a762",
+      "asset": "flight_wall",
+      "x": 9640,
+      "y": 435,
+      "w": 76,
+      "h": 285,
+      "range": 128,
+      "repeat": false
+    },
+    {
+      "id": "4ff0236f-81ac-4dee-a6fd-fa138ba51f78",
+      "asset": "flight_wall",
+      "x": 9860,
+      "y": 0,
+      "w": 76,
+      "h": 235,
+      "range": 128,
+      "repeat": false
+    },
+    {
+      "id": "e2454510-d957-47a4-b839-ceb3cf764d18",
+      "asset": "flight_wall",
+      "x": 9860,
+      "y": 525,
+      "w": 76,
+      "h": 195,
+      "range": 128,
+      "repeat": false
+    },
+    {
+      "id": "0c93fafc-7d39-404d-ab4c-67aa0df1214a",
+      "asset": "flight_wall",
+      "x": 10080,
+      "y": 0,
+      "w": 76,
+      "h": 185,
+      "range": 128,
+      "repeat": false
+    },
+    {
+      "id": "f3ade76e-909c-4dde-9624-94bcf880d3fd",
+      "asset": "flight_wall",
+      "x": 10080,
+      "y": 475,
+      "w": 76,
+      "h": 245,
+      "range": 128,
+      "repeat": false
+    },
+    {
+      "id": "ddaef4ec-4bf0-45b6-9591-15cfb94cb0e8",
+      "asset": "assets/enemies/drone/idle.png",
+      "x": 10190,
+      "y": 312,
+      "w": 64,
+      "h": 36,
+      "range": 128,
+      "repeat": false
+    },
+    {
+      "id": "59e5b7df-84df-4ae8-b42d-6c72b3b1928f",
+      "asset": "flight_wall",
+      "x": 10300,
+      "y": 0,
+      "w": 76,
+      "h": 265,
+      "range": 128,
+      "repeat": false
+    },
+    {
+      "id": "1b7ac324-8b95-44bc-b439-194c91daa808",
+      "asset": "flight_wall",
+      "x": 10300,
+      "y": 555,
+      "w": 76,
+      "h": 165,
+      "range": 128,
+      "repeat": false
+    },
+    {
+      "id": "16af842a-1245-47c6-b1f4-4c8287ac673f",
+      "asset": "flight_wall",
+      "x": 10520,
+      "y": 0,
+      "w": 76,
+      "h": 145,
+      "range": 128,
+      "repeat": false
+    },
+    {
+      "id": "b2d65f03-00f1-4eee-b659-52def4f85640",
+      "asset": "flight_wall",
+      "x": 10520,
+      "y": 435,
+      "w": 76,
+      "h": 285,
+      "range": 128,
+      "repeat": false
+    },
+    {
+      "id": "c95ea041-f20d-40e3-bae8-3ebe9ae1bb1b",
+      "asset": "flight_wall",
+      "x": 10740,
+      "y": 0,
+      "w": 76,
+      "h": 235,
+      "range": 128,
+      "repeat": false
+    },
+    {
+      "id": "de04017f-7b29-44e1-aaa7-c312f20f1000",
+      "asset": "flight_wall",
+      "x": 10740,
+      "y": 525,
+      "w": 76,
+      "h": 195,
+      "range": 128,
+      "repeat": false
+    },
+    {
+      "id": "84463014-9173-4bc0-ad25-cb1a54449d90",
+      "asset": "assets/enemies/drone/idle.png",
+      "x": 10850,
+      "y": 362,
+      "w": 64,
+      "h": 36,
+      "range": 128,
+      "repeat": false
+    },
+    {
+      "id": "b573a9fc-a488-4290-a687-2a79277d8e91",
+      "asset": "flight_wall",
+      "x": 10960,
+      "y": 0,
+      "w": 76,
+      "h": 185,
+      "range": 128,
+      "repeat": false
+    },
+    {
+      "id": "897a4fed-8f19-47f1-ad9b-54825cf8cd33",
+      "asset": "flight_wall",
+      "x": 10960,
+      "y": 475,
+      "w": 76,
+      "h": 245,
+      "range": 128,
+      "repeat": false
+    },
+    {
+      "id": "ef11d862-8e4a-429f-b7ce-7cc6cb217849",
+      "asset": "flight_wall",
+      "x": 11180,
+      "y": 0,
+      "w": 76,
+      "h": 265,
+      "range": 128,
+      "repeat": false
+    },
+    {
+      "id": "8bcea202-cc97-450e-b213-62f3ed6305d2",
+      "asset": "flight_wall",
+      "x": 11180,
+      "y": 555,
+      "w": 76,
+      "h": 165,
+      "range": 128,
+      "repeat": false
+    },
+    {
+      "id": "66aaa333-9f92-4c29-8cb1-0c9eda2833bd",
+      "asset": "flight_wall",
+      "x": 11400,
+      "y": 0,
+      "w": 76,
+      "h": 145,
+      "range": 128,
+      "repeat": false
+    },
+    {
+      "id": "03e6ca71-6efd-4efe-ab5e-455db6ec29b7",
+      "asset": "flight_wall",
+      "x": 11400,
+      "y": 435,
+      "w": 76,
+      "h": 285,
+      "range": 128,
+      "repeat": false
+    },
+    {
+      "id": "5379a48b-7deb-4e69-8236-6ea35ca48439",
+      "asset": "assets/enemies/drone/idle.png",
+      "x": 11510,
+      "y": 272,
+      "w": 64,
+      "h": 36,
+      "range": 128,
+      "repeat": false
+    },
+    {
+      "id": "38aa1aea-dae4-41e4-8edb-5f82d2c98f85",
+      "asset": "flight_wall",
+      "x": 11620,
+      "y": 0,
+      "w": 76,
+      "h": 235,
+      "range": 128,
+      "repeat": false
+    },
+    {
+      "id": "6f8aafa6-9777-4e51-aec6-40ec40e23814",
+      "asset": "flight_wall",
+      "x": 11620,
+      "y": 525,
+      "w": 76,
+      "h": 195,
+      "range": 128,
+      "repeat": false
+    },
+    {
+      "id": "0875d534-0eba-4da6-8413-52e62365dd39",
+      "asset": "exit",
+      "x": 11900,
+      "y": 490,
+      "w": 80,
+      "h": 110,
+      "range": 128,
+      "repeat": false,
+      "requiresFlight": true
+    },
+    {
+      "id": "0861debe-8a2c-4661-a760-399d102ef9d8",
+      "asset": "assets/terrain/floor_metal.png",
+      "x": 11720,
+      "y": 600,
+      "w": 280,
+      "h": 60,
+      "range": 128,
+      "repeat": false
+    },
+    {
+      "id": "9f48f961-63bc-451b-86fc-6fc160e4d315",
+      "asset": "assets/tiles/block_question.png",
+      "x": 7507,
+      "y": 465,
+      "w": 48,
+      "h": 48,
+      "range": 128,
+      "repeat": false,
+      "reward": "wrench",
+      "removeOnHit": true
+    }
+  ]
+}

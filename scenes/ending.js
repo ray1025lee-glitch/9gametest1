@@ -1,0 +1,6 @@
+'use strict';
+class Part_ending {
+beginLanding(){if(this.landing||this.finishing||this.dead)return;this.landing=true;this.flight=false;this.releaseHeld();this.matter.body.setVelocity(this.p,{x:0,y:0});this.matter.world.pause();this.landingStart=this.time.now;this.landingFrom={...this.p.position};this.say('抵達出口，降落後返回實驗室');}
+updateLanding(t,dt){const f=Phaser.Math.Clamp((t-this.landingStart)/850,0,1);const a=this.landingFrom;this.matter.body.setPosition(this.p,{x:Phaser.Math.Linear(a.x,28680,f),y:Phaser.Math.Linear(a.y,576,f)});this.follow.x=this.p.position.x;this.ground=f===1?t:-999;this.jumpUntil=0;this.dash=0;this.drawRobot(t,0);this.flower.clear();if(this.hasFlower)paintFlower(this.flower,this.p.position.x+this.face*3,this.p.position.y-23);else if(!progress.flower)paintFlower(this.flower,25020,600);this.drawHUD(t);if(f<1)return;this.finishing=true;progress.completed=true;if(this.hasFlower&&!progress.flower)progress.pending=true;this.input.keyboard.resetKeys();this.scene.start('loading',{next:'lab',carryFlower:progress.pending});}
+}
+for (const key of Object.getOwnPropertyNames(Part_ending.prototype)) { if(key!=="constructor") Object.defineProperty(World.prototype,key,Object.getOwnPropertyDescriptor(Part_ending.prototype,key)); }
